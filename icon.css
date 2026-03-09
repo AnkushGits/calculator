@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+button{
+    font-size: larger;
+    font-weight: 600;
+}
+.icon{
+    padding-top: 80px;
+    margin: 30%;
+    justify-self: center;
+    align-items: center;
+}
+.iconofcalculator{
+    background-color: orange;
+    font-weight: 500%;
+    border: none;
+    color: white;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.iconofcalculator:hover{
+    background: rgb(237, 106, 6);
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgb(102, 72, 15), 0 0 20px rgb(229, 142, 11);
+}
